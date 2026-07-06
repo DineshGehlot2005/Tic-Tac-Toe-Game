@@ -1,0 +1,158 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    background-attachment: fixed;
+}
+
+main {
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    color: #fff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.4),
+                 0 0 20px rgba(255, 82, 197, 0.4);
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.game {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 15px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+#btn {
+    width: 100px;
+    height: 100px;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #fff;
+    background: linear-gradient(145deg, #2c2a3d, #201e2e);
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.15s ease, background 0.25s ease, box-shadow 0.25s ease;
+    box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.3);
+}
+
+#btn:hover {
+    background: linear-gradient(145deg, #3a374f, #2b2940);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(255, 82, 197, 0.3);
+}
+
+#btn:active {
+    transform: scale(0.95);
+}
+
+#btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.85;
+}
+
+/* Optional: color X and O differently if your JS sets textContent to "X" or "O" */
+#btn:not(:empty) {
+    color: #ff52c5;
+}
+
+#reset-btn {
+    margin-top: 25px;
+    padding: 12px 32px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #fff;
+    background: linear-gradient(135deg, #ff52c5, #8f5eff);
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(143, 94, 255, 0.4);
+    transition: transform 0.15s ease, box-shadow 0.25s ease;
+}
+ 
+#reset-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(255, 82, 197, 0.5);
+}
+ 
+#reset-btn:active {
+    transform: scale(0.96);
+}
+
+
+.msg-container {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    background: rgba(15, 12, 25, 0.85);
+    backdrop-filter: blur(4px);
+    z-index: 100;
+}
+ 
+#msg {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #fff;
+    text-align: center;
+    padding: 0 20px;
+    text-shadow: 0 0 15px rgba(255, 82, 197, 0.6);
+}
+ 
+#start-btn {
+    padding: 14px 36px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #fff;
+    background: linear-gradient(135deg, #ff52c5, #8f5eff);
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(143, 94, 255, 0.4);
+    transition: transform 0.15s ease, box-shadow 0.25s ease;
+}
+ 
+#start-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(255, 82, 197, 0.5);
+}
+ 
+#start-btn:active {
+    transform: scale(0.96);
+}
+ 
+.hide {
+    display: none;
+}
